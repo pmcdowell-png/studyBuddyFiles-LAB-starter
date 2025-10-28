@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <!-- Bootstrap 4.5.2 CSS -->
+    <link rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z"
+      crossorigin="anonymous" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Ubuntu:wght@300;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" crossorigin="anonymous">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <title>StudyBuddy – Bootstrap Enhanced</title>
+  </head>
+
+  <body class="bg-light">
+
+    <!-- ░░ Navbar ░░ -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary p-3">
+      <div class="container">
+        <a class="navbar-brand font-weight-bold text-light" href="#">studyBuddy</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ml-auto text-center">
+            <li class="nav-item mx-2"><a class="nav-link text-light" href="#features">Features</a></li>
+            <li class="nav-item mx-2"><a class="nav-link text-light" href="#testimonials">Testimonials</a></li>
+            <li class="nav-item mx-2"><a class="nav-link text-light" href="#pricing">Pricing</a></li>
+            <li class="nav-item mx-2"><a class="nav-link text-light" href="#signup">Join</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ░░ Title Section ░░ -->
+    <section id="title" class="container-fluid bg-light py-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-left">
+            <h1 class="display-4 font-weight-bold text-primary">Find your perfect study partner!</h1>
+            <p class="lead font-italic">🎀💃Connect, collaborate, and achieve academic success together💃🎀</p>
+            <div class="d-flex justify-content-center justify-content-md-start">
+              <a href="#" class="btn btn-primary btn-lg mx-2 rotate-btn"><i class="fab fa-apple"></i> App Store</a>
+              <a href="#" class="btn btn-outline-secondary btn-lg mx-2 rotate-btn"><i class="fab fa-google-play"></i> Google Play</a>
+            </div>
+          </div>
+          <div class="col-md-6 text-center">
+            <img src="images/iphone-400.png" class="img-fluid rounded float-md-end" alt="Study App icon shown on iPhone">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ Features ░░ -->
+    <section id="features" class="container my-5">
+      <div class="row text-center">
+        <div class="col-12 mb-4">
+          <h2 class="font-weight-bold text-primary">App Features</h2>
+          <p class="text-muted">Smarter studying made simple.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-sm-12 col-md-4 mb-4">
+          <div class="feature-box p-4 bg-light rounded">
+            <i class="fas fa-heart fa-3x text-danger mb-3"></i>
+            <h3 class="font-weight-bold">Easy to Use</h3>
+            <p>Intuitive and fast to connect with classmates instantly.</p>
+          </div>
+        </div>
+        <div class="col-sm-12 col-md-4 mb-4">
+          <div class="feature-box p-4 bg-light rounded">
+            <i class="fas fa-user-graduate fa-3x text-primary mb-3"></i>
+            <h3 class="font-weight-bold">Diverse Students</h3>
+            <p>Meet motivated learners from every field of study.</p>
+          </div>
+        </div>
+        <div class="col-sm-12 col-md-4 mb-4">
+          <div class="feature-box p-4 bg-light rounded">
+            <i class="fas fa-clock fa-3x text-success mb-3"></i>
+            <h3 class="font-weight-bold">24/7 Access</h3>
+            <p>Study anytime with partners in any time zone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ Testimonials ░░ -->
+    <section id="testimonials" class="bg-primary text-light py-5">
+      <div class="container text-center">
+        <h2 class="font-weight-bold mb-4">What Students Say</h2>
+        <div id="testimonial-carousel" class="carousel slide" data-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="images/study-img-300.jpg" class="testimonial-image img-fluid rounded-circle mb-3" alt="students collaboratively studying in the daylight">
+              <blockquote class="blockquote">
+                <p class="font-italic">“StudyBuddy helped me boost my GPA and confidence!”</p>
+                <footer class="blockquote-footer text-light">Martin, UC Berkeley</footer>
+              </blockquote>
+            </div>
+            <div class="carousel-item">
+              <img src="images/study-img-300.jpg" class="testimonial-image img-fluid rounded-circle mb-3" alt="students collaboratively studying in the daylight">
+              <blockquote class="blockquote">
+                <p class="font-italic">“I found amazing study partners and friends through the app!”</p>
+                <footer class="blockquote-footer text-light">Maria, 22,SDSU</footer>
+              </blockquote>
+            </div>
+          </div>
+          <a class="carousel-control-prev" href="#testimonial-carousel" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </a>
+          <a class="carousel-control-next" href="#testimonial-carousel" role="button" data-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ Pricing ░░ -->
+    <section id="pricing" class="container my-5">
+      <div class="text-center mb-4">
+        <h2 class="font-weight-bold text-primary">🦖Pricing Plans🦖</h2>
+        <p>Choose the perfect plan for your academic goals.</p>
+      </div>
+      <div class="row">
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white text-center font-weight-bold">Free</div>
+            <div class="card-body text-center">
+              <h2 class="text-primary">$0</h2>
+              <p>5 matches/day • 10 messages/day</p>
+              <a href="#" class="btn btn-outline-secondary">Sign Up</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="card shadow-sm">
+            <div class="card-header bg-success text-white text-center font-weight-bold">Pro</div>
+            <div class="card-body text-center">
+              <h2 class="text-success">$29</h2>
+              <p>Unlimited matches & messages</p>
+              <a href="#" class="btn btn-primary">Join Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-12 mb-4">
+          <div class="card shadow-sm">
+            <div class="card-header bg-danger text-white text-center font-weight-bold">Elite</div>
+            <div class="card-body text-center">
+              <h2 class="text-danger">$59</h2>
+              <p>Priority listing & early event access</p>
+              <a href="#" class="btn btn-outline-secondary">Upgrade</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ Signup Form ░░ -->
+    <section id="signup" class="container-fluid bg-light py-5">
+      <div class="container">
+        <h2 class="font-weight-bold text-center text-primary mb-4">Join the StudyBuddy Community</h2>
+        <form class="mx-auto" style="max-width: 500px;">
+          <div class="form-group mb-3">
+            <label for="name" class="form-label font-weight-bold">Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Your full name">
+          </div>
+          <div class="form-group mb-3">
+            <label for="email" class="form-label font-weight-bold">Email address</label>
+            <input type="email" class="form-control" id="email" placeholder="name@example.com">
+          </div>
+          <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" id="updates">
+            <label class="form-check-label" for="updates">Send me study tips and app updates</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg d-block mx-auto rotate-btn">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ░░ Footer ░░ -->
+    <footer id="footer" class="bg-primary text-light text-center py-4">
+      <div class="container">
+        <p class="mb-2">© <span id="year"></span> StudyBuddy</p>
+        <div class="d-flex justify-content-center">
+          <a href="#" class="text-light mx-2"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="text-light mx-2"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="text-light mx-2"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS (order matters) -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  </body>
+</html>

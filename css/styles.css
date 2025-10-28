@@ -1,2 +1,61 @@
+body {
+  font-family: "Montserrat", sans-serif;
+  scroll-behavior: smooth;
+}
 
-/* COGS3 studyBuddy specific styles go here. */
+/* Navbar */
+.navbar {
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* Rotating button animation */
+.rotate-btn {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.rotate-btn:hover {
+  transform: rotate(-5deg) scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Title section image */
+.title-image {
+  max-width: 85%;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* Feature boxes */
+.feature-box {
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+.feature-box:hover {
+  transform: translateY(-6px);
+  background-color: #f0f8ff;
+}
+
+/* Testimonials */
+.testimonial-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Form */
+form .form-control {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+form .btn-primary {
+  width: 100%;
+}
+
+/* Footer */
+#footer {
+  font-size: 0.95rem;
+}
+#footer i:hover {
+  transform: scale(1.2);
+  transition: 0.3s;
+}
